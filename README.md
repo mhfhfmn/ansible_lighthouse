@@ -1,4 +1,4 @@
-# Ansible Playbook: ClickHouse + Vector
+# Ansible Playbook: ClickHouse + Vector + LightHouse
 
 Playbook для автоматической установки и настройки ClickHouse (аналитическая СУБД) и Vector (сборщик логов) на хостах с RedHat-совместимыми ОС (RHEL/CentOS/Rocky/AlmaLinux).
 
